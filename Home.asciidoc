@@ -1,0 +1,3 @@
+Welcome to the activemq wiki!
+
+two ways for invoke mq, queue and topic
